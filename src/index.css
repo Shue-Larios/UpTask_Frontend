@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/forms";
+@import 'alertifyjs/build/css/alertify.css';
+@import 'alertifyjs/build/css/themes/default.css';
